@@ -902,3 +902,41 @@ The official course syllabus lists resources including W3Schools, Spring documen
 This repository is maintained as a record of laboratory exercises and project implementations completed for the Full Stack Application Development course under the B.Tech Computer Science and Engineering curriculum.
 
 The laboratory work follows the prescribed experiments and projects specified in the Vel Tech University course syllabus.
+=======
+# FSD Laboratory Tasks 1-7
+
+This project implements seven lab tasks using Node.js, Express, MySQL, and vanilla frontend.
+
+Prerequisites:
+- Node.js
+- MySQL server
+
+Setup:
+1. Create the database and tables: run `database/schema.sql` in MySQL.
+2. Load sample data: run `database/seed.sql`.
+3. Create triggers and views: run `database/triggers.sql` and `database/views.sql`.
+4. Copy `.env.example` to `.env` and fill values.
+5. Install dependencies: `npm install`.
+6. Start server: `npm start`.
+
+Frontend pages:
+- Task 1: frontend/task1/index.html
+- Task 2: frontend/task2/index.html
+- Task 3: frontend/task3/index.html
+- Task 4: frontend/task4/index.html
+- Task 5: frontend/task5/index.html
+- Task 6: frontend/task6/index.html
+- Task 7: frontend/task7/index.html
+
+API endpoints:
+- POST /api/students
+- GET /api/students
+- GET /api/students/stats/departments
+- POST /api/login
+- GET /api/orders
+- GET /api/orders/stats/top-order
+- GET /api/orders/stats/top-customer
+- POST /api/payment
+- GET /api/payment/accounts
+- GET /api/audit/daily
+>>>>>>> 3a2b7dc (Add FSD lab tasks and Project-1 and Project-2)
