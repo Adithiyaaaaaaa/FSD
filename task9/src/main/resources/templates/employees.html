@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee List</title>
+</head>
+<body>
+    <h1>Employees</h1>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Salary</th>
+        </tr>
+        <tr th:each="employee : ${employees}">
+            <td th:text="${employee.id}">1</td>
+            <td><a th:href="@{'/employees/' + ${employee.id}}" th:text="${employee.name}">Name</a></td>
+            <td th:text="${employee.department}">Department</td>
+            <td th:text="${employee.salary}">Salary</td>
+        </tr>
+    </table>
+</body>
+</html>

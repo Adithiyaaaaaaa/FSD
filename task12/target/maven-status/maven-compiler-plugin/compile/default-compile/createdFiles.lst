@@ -1,0 +1,5 @@
+com\fsd\task12\ProductManagementApplication.class
+com\fsd\task12\repository\ProductRepository.class
+com\fsd\task12\entity\Product.class
+com\fsd\task12\service\ProductService.class
+com\fsd\task12\controller\ProductController.class

@@ -5,6 +5,7 @@ export default function Header(){
     <header className="header">
       <div className="container">
         <h1 className="event-title">TechNova 2026 - Ticket Booking</h1>
+        <div className="event-badge">🎟️ Secure Event Registration</div>
       </div>
     </header>
   )

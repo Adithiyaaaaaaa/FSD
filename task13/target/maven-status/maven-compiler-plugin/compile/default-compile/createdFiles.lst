@@ -1,0 +1,9 @@
+com\fsd\task13\ProductValidationApplication.class
+com\fsd\task13\exception\ResourceNotFoundException.class
+com\fsd\task13\exception\InvalidProductException.class
+com\fsd\task13\controller\ProductController.class
+com\fsd\task13\exception\GlobalExceptionHandler.class
+com\fsd\task13\service\ProductService.class
+com\fsd\task13\entity\Product.class
+com\fsd\task13\repository\ProductRepository.class
+com\fsd\task13\exception\ApiError.class

@@ -1,0 +1,5 @@
+com\fsd\task11\controller\StudentController.class
+com\fsd\task11\service\StudentService.class
+com\fsd\task11\repository\StudentRepository.class
+com\fsd\task11\entity\Student.class
+com\fsd\task11\SpringDataJpaApplication.class
